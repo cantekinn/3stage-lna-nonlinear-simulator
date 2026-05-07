@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+sim/*.raw
+sim/*.log
+sim/*.cir
+sim/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
